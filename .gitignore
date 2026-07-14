@@ -1,0 +1,13 @@
+# LaTeX compile clutter
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.toc
+
+# Uncomment to keep your applications, trackers, and generated dashboard out
+# of the repo (recommended if your copy is public):
+# applications/
+# dashboard.html

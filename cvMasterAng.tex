@@ -1,0 +1,173 @@
+\documentclass[letterpaper,11pt]{article}
+
+% ============================================================================
+% MASTER CV — ENGLISH. Replace the sample content with your own, but keep the
+% preamble, macros, and structure: they are what make the CV ATS-parseable
+% (T1 fontenc, text labels instead of icons, no photo, glyphtounicode).
+% Keep this file in sync with cvMasterFr.tex.
+% ============================================================================
+
+% -------------------- ENCODING / ATS EXTRACTION FIX --------------------
+\usepackage[utf8]{inputenc}   % source read as UTF-8
+\usepackage[T1]{fontenc}      % accents = 1 extractable glyph (fixes ATS scramble)
+\usepackage{lmodern}          % native T1 font, clean accents, zero font warnings
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}   % the ATS fix is fontenc, not babel
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{graphicx}
+
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.8in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+% -------------------- COMMANDS --------------------
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+% Macros without tabular*: guaranteed machine reading order (title -> date)
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \textbf{#1} \hfill #2 \\
+    \textit{\small#3} \hfill \textit{\small #4}
+    \vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \small#1 \hfill #2
+    \vspace{-8pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\setlength{\footskip}{4.08003pt}
+
+% -------------------- DOCUMENT --------------------
+\begin{document}
+
+% -------------------- HEADING --------------------
+% Text labels instead of FontAwesome icons (unreadable by ATS); no photo.
+\begin{center}
+    \textbf{\Huge \scshape First Last} \\ \vspace{6pt}
+    \small
+    \textbf{GitHub:} \href{https://github.com/your-handle}{your-handle} \quad
+    \textbf{LinkedIn:} \href{https://www.linkedin.com/in/your-profile}{your-profile} \quad
+    \textbf{Email:} \href{mailto:you@example.com}{you@example.com} \quad
+    \textbf{Tel:} +33 6 00 00 00 00
+\end{center}
+
+\vspace{-4pt}
+\begin{center}
+    \textit{\textbf{Your main title}} \\ \vspace{2pt}
+    \textit{Available for a permanent position from <date>}
+\end{center}
+
+% -------------------- PROFILE --------------------
+\vspace{-2pt}
+\section{Profile}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \item{\small{Two sentences max: who you are, your degree, what you can do.
+  Concrete, no buzzwords.}}
+\end{itemize}
+\vspace{-16pt}
+
+% -------------------- EXPERIENCE --------------------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Job title} \;|\; \footnotesize\emph{Company}}{Month 20XX~---~Present}
+      \resumeItemListStart
+        \resumeItem{What you did, one idea per bullet, concrete verb, real numbers}
+        \resumeItem{Another achievement}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-13pt}
+
+% -------------------- EDUCATION --------------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {School / university name}{City, Country}
+      {Degree~---~Major}{20XX~---~20XX}
+  \resumeSubHeadingListEnd
+
+% -------------------- PROJECTS --------------------
+% This is the section /tailor-cv swaps per posting, from the PROJECTS.md
+% bullets. Put your default 2-3 projects here.
+\section{Projects}
+  \resumeSubHeadingListStart
+
+\resumeProjectHeading
+  {\textbf{Project name} \;|\; \footnotesize\emph{Main tools (short list)}}{20XX}
+  \resumeItemListStart
+    \resumeItem{What the project does and what you built}
+    \resumeItem{Concrete outcome (performance, usage, ranking)}
+  \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+% -------------------- SKILLS --------------------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \item{
+    \textbf{Domain 1}{: tools, libraries, concepts} \\
+    \vspace{4pt}
+    \textbf{Programming}{: your languages, strongest first} \\
+    \vspace{4pt}
+    \textbf{DevOps}{: Git, ...} \\
+    \vspace{4pt}
+    \textbf{Languages}{: English (level), French (level)}
+  }
+\end{itemize}
+\vspace{-5pt}
+
+% -------------------- CERTIFICATIONS --------------------
+% Delete this section if you have none.
+\section{Certifications}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \item{\small{
+    \textbf{Certification name} (Issuer), 20XX
+  }}
+\end{itemize}
+
+\end{document}
